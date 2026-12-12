@@ -1,0 +1,21 @@
+{
+  "name": "nile-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nile Institute of Languages & Education - CMS platform (Next.js + Express + MongoDB)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @nile/web",
+    "dev:api": "npm run dev --workspace @nile/api",
+    "build:web": "npm run build --workspace @nile/web",
+    "build:api": "npm run build --workspace @nile/api",
+    "seed": "npm run seed --workspace @nile/api",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
